@@ -1,75 +1,27 @@
-<div align="center">
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1200&color=6366F1&center=true&vCenter=true&width=600&lines=Fullstack+Developer;React+%2B+Vue+%2B+Laravel+%2B+Next.js;Building+systems+people+actually+use" alt="Typing SVG" />
-</a>
-
-</div>
-
 ### Dary Ibrahim Akram
 
-Fullstack developer with a focus on shipping production systems — not just tutorial projects. Currently completing a D4 in Smart City Information Systems.
+Fullstack web developer from Bekasi, Indonesia. I mostly work with Next.js, TypeScript, and PostgreSQL.
 
-- Interning at **PT Beone Optima Solusi**, solo-developing **KonsulExpert**, an online consultation platform (booking, payments, scheduling)
-- Freelance developer with ongoing client work
-- Contact: [daryibrahimakram@gmail.com](mailto:daryibrahimakram@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dary-ibrahim-akram-b3253734a/)
+From July to December 2026 I was a fullstack developer intern at PT Beone Optima Solusi. I'm finishing a D4 in Smart City Information Systems.
 
----
+- Portfolio: [daryibrahim6.github.io/en](https://daryibrahim6.github.io/en/)
+- LinkedIn: [dary-ibrahim-akram](https://www.linkedin.com/in/dary-ibrahim-akram/)
+- Email: [daryibrahimakram@gmail.com](mailto:daryibrahimakram@gmail.com)
 
 ### Projects
 
-**KonsulExpert** *(private repository — client project)* — Online consultation marketplace, solo-built during a software engineering internship at PT Beone Optima Solusi. Covers the full flow: client search, consultant booking and scheduling, payment via Duitku, admin/consultant dashboards, consultant qualification and availability management, and automated tests across booking, refund, and admin-access paths. Deployed through a Dockerized pipeline with GitLab CI/CD.
-`Next.js` `React` `PostgreSQL` `Tailwind CSS` `Docker` `GitLab CI/CD`
+**Consultation marketplace** (internship, private repository)<br>
+Search, booking, sandbox payment, and video sessions for clients, consultants, and admins.<br>
+`Next.js` `TypeScript` `PostgreSQL` `Prisma`
 
-**[SIPEDA](https://sipeda.vercel.app/)** — Blood donation management system for **PMI Kabupaten Indramayu**, currently in active use. Rebuilt from v1 to v2 off a full PRD, delivered phase by phase.
-`Next.js` `React` `Supabase` `Tailwind CSS`
+**[SIPEDA](https://github.com/daryibrahim6/sipeda-frontend)** (course project, team of four)<br>
+A working prototype for blood donation registration, scheduling, and stock.<br>
+`Next.js` `Supabase` `Tailwind CSS`
 
-**[Traffic Density Classifier](https://traffic-density-cnn.vercel.app)** — CNN built on MobileNetV2 transfer learning that classifies road traffic density from images, deployed and live.
-`Python` `TensorFlow/Keras` `Vercel`
+**[Traffic Density Classifier](https://github.com/daryibrahim6/traffic-density-cnn)** (course project)<br>
+A MobileNetV2 model that sorts road images into light, moderate, and heavy traffic, with a [web demo](https://traffic-density-cnn.vercel.app).<br>
+`Python` `TensorFlow/Keras` `TensorFlow.js`
 
-**Helmet Detection** *(Streamlit demo currently offline — free-tier hosting limit reached)* — Real-time helmet compliance detection using YOLOv8, identifying whether riders are wearing helmets from image/video input.
-`Python` `YOLOv8` `Computer Vision`
-
----
-
-### Tech Stack
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Database**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-**Machine Learning / Computer Vision**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
----
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=daryibrahim6&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub Streak" height="165"/>
-
-</div>
-
-<div align="center">
-
-*GPA 3.94/4.00 · West Java, Indonesia*
-
-</div>
+**[Helmet Detection](https://github.com/daryibrahim6/Helmet-Detection-fix)** (course project)<br>
+YOLOv8 with a Streamlit demo for images, video, and webcam.<br>
+`Python` `YOLOv8` `OpenCV`
